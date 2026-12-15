@@ -5,7 +5,7 @@ const sources = 'openai anthropic google-gemini github microsoft google telegram
 const names = 'OpenAI Claude Gemini GitHub Microsoft Google Telegram TelegramIP Apple SteamCN Steam China Global ChinaIPs'.split(' ');
 const min = [10,8,10,20,300,500,8,5,700,8,25,50000,12000,2500];
 const curl = url => execFileSync('curl',['-fsSL','--retry','3','--max-time','60',url],{encoding:'utf8',maxBuffer:16000000});
-const rev = JSON.parse(curl('https://api.github.com/repos/MetaCubeX/meta-rules-dat/branches/meta')).commit.sha;
+const rev = execFileSync('git',['ls-remote','--exit-code','https://github.com/MetaCubeX/meta-rules-dat.git','refs/heads/meta'],{encoding:'utf8'}).slice(0,40);
 if(!/^[a-f0-9]{40}$/.test(rev)) throw Error('Invalid upstream revision');
 console.log(rev);
 const files = sources.map((source,i)=>{
