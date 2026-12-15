@@ -1,13 +1,20 @@
 # Quantumult X 分流规则
 
-来源为 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat/tree/meta/geo)，按 GPL-3.0 提供。此目录为自动转换版本，详见 [转换脚本](../convert.mjs) 和 [许可证](LICENSE)。
+来源为 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat/tree/meta/geo)。本目录按 [GPL-3.0](LICENSE) 提供，保留各列表的完整内容，仅转换格式。
 
-每天北京时间 04:23 计划更新，也可从 Actions 手动运行。脚本固定本次上游版本，转换精确域名、后缀域名、IPv4 和 IPv6。运行日志记录上游提交。格式异常或条目大幅减少时保留上次版本。
+[转换脚本](../convert.mjs) 每天北京时间 04:23 计划运行，也可从 Actions 手动触发。每次使用同一个上游提交，格式异常或条目大幅减少时保留上次版本。
 
-在 Quantumult X 的 filter_remote 中使用原始文件链接，设置 opt-parser=false，并通过 force-policy 指定本机策略。文件内的默认策略名为文件名去掉扩展名。
+在 filter_remote 中使用原始文件链接，设置 opt-parser=false，通过 force-policy 指定本机策略。建议依次加载以下列表，通用规则放在专项规则之后。
 
-## 组合分流
+1. GitHub.list
+2. category-ai-!cn.list
+3. Microsoft.list
+4. Google.list
+5. Telegram.list
+6. TelegramIP.list
+7. Apple.list
+8. SteamCN.list
+9. Steam.list
+10. Global.list
 
-原始转换文件保留完整内容。组合使用 GitHub、category-ai-!cn-route、Microsoft-route、SteamCN、Steam-route、Google-route、Apple-route、Telegram-route、TelegramIP、Global-route，按此顺序加载。带 -route 的文件删除了前面域名列表已收录的同类型同域名规则。父子域名保留，具体匹配仍取决于客户端。请用 force-policy 指定策略。
-
-AI 来源为 MetaCubeX 的 category-ai-!cn，GitHub Copilot 优先归 GitHub。SteamCN 优先于 Steam。IP 列表独立处理。
+开启分流匹配优化时，不同规则类型的优先级可能影响结果。可通过客户端请求日志确认命中策略。
