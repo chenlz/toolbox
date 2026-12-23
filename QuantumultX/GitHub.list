@@ -57,10 +57,10 @@ host-suffix, octocaptcha.com, GitHub
 host-suffix, opensource.guide, GitHub
 host-suffix, repo.new, GitHub
 host-suffix, thegithubshop.com, GitHub
-host-suffix, githubcopilot.com, GitHub
 host-suffix, npm.community, GitHub
 host-suffix, npmjs.com, GitHub
 host-suffix, npmjs.org, GitHub
+host-suffix, githubcopilot.com, GitHub
 host-suffix, cafe.github.com, GitHub
 host-suffix, collector.github.com, GitHub
 host, copilot-telemetry-service.githubusercontent.com, GitHub
