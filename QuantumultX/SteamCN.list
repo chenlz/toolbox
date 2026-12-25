@@ -1,20 +1,18 @@
 # MetaCubeX/meta-rules-dat meta/geo/geosite/steam@cn.list | GPL-3.0 | use force-policy
-host-suffix, steamserver.net, SteamCN
-host-suffix, steamusercontent.com, SteamCN
+host-suffix, client-update.queniuqe.com, SteamCN
 host-suffix, csgo.com.cn, SteamCN
 host-suffix, csgo.wmsj.cn, SteamCN
+host-suffix, dl.steam.clngaa.com, SteamCN
 host-suffix, dota2.com.cn, SteamCN
 host-suffix, dota2.wmsj.cn, SteamCN
-host-suffix, wmsjsteam.com, SteamCN
-host-suffix, client-update.queniuqe.com, SteamCN
-host-suffix, dl.steam.clngaa.com, SteamCN
+host-suffix, gstore.val.manlaxy.com, SteamCN
 host-suffix, st.dl.bscstorage.net, SteamCN
 host-suffix, st.dl.eccdnx.com, SteamCN
 host-suffix, st.dl.pinyuncloud.com, SteamCN
+host-suffix, steamchina.com, SteamCN
 host-suffix, steampowered.com.8686c.com, SteamCN
 host-suffix, steamstatic.com.8686c.com, SteamCN
+host-suffix, wmsjsteam.com, SteamCN
 host, alibaba.cdn.steampipe.steamcontent.com, SteamCN
 host, lv.queniujq.cn, SteamCN
 host, xz.pphimalayanrt.com, SteamCN
-host-suffix, steamchina.com, SteamCN
-host-suffix, gstore.val.manlaxy.com, SteamCN
