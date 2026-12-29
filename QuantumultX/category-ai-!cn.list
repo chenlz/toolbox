@@ -176,6 +176,7 @@ host-suffix, searchgpt.com, category-ai-!cn
 host-suffix, sider.ai, category-ai-!cn
 host-suffix, sora.com, category-ai-!cn
 host-suffix, spicywriter.com, category-ai-!cn
+host-suffix, stitch.google.com, category-ai-!cn
 host-suffix, stitch.withgoogle.com, category-ai-!cn
 host-suffix, suno.ai, category-ai-!cn
 host-suffix, suno.com, category-ai-!cn
@@ -250,5 +251,6 @@ host, production-copilot-host-westus.webpubsub.azure.com, category-ai-!cn
 host, production-openaicom-storage.azureedge.net, category-ai-!cn
 host, robinfrontend-pa.googleapis.com, category-ai-!cn
 host, servd-anthropic-website.b-cdn.net, category-ai-!cn
+host, stitch.googleapis.com, category-ai-!cn
 host, webchannel-alkalimakersuite-pa.clients.google.com, category-ai-!cn
 host, webchannel-alkalimakersuite-pa.clients6.google.com, category-ai-!cn

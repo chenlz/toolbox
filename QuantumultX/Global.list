@@ -19726,6 +19726,7 @@ host-suffix, regex101.com, Global
 host-suffix, regiongold.com, Global
 host-suffix, registerhulu.com, Global
 host-suffix, registeridm.com, Global
+host-suffix, regprivate.ru, Global
 host-suffix, reiporno.com, Global
 host-suffix, relap.mail.ru, Global
 host-suffix, relateiq.com, Global
@@ -21697,6 +21698,7 @@ host-suffix, steelbrick.com, Global
 host-suffix, steemit.com, Global
 host-suffix, steezylist.com, Global
 host-suffix, steganos.com, Global
+host-suffix, stel.com, Global
 host-suffix, stellasora.global, Global
 host-suffix, stellasora.jp, Global
 host-suffix, stepdaughter.love, Global
@@ -23580,6 +23582,7 @@ host-suffix, v2.help, Global
 host-suffix, v2.hysteria.network, Global
 host-suffix, v2ex.co, Global
 host-suffix, v2ex.com, Global
+host-suffix, v2ex.pro, Global
 host-suffix, v2fly.org, Global
 host-suffix, v2ph.com, Global
 host-suffix, v2ray.com, Global
@@ -26317,11 +26320,16 @@ host-suffix, youtube.co.hu, Global
 host-suffix, youtube.co.id, Global
 host-suffix, youtube.co.il, Global
 host-suffix, youtube.co.in, Global
+host-suffix, youtube.co.it, Global
 host-suffix, youtube.co.jp, Global
 host-suffix, youtube.co.ke, Global
 host-suffix, youtube.co.kr, Global
 host-suffix, youtube.co.ma, Global
+host-suffix, youtube.co.me, Global
+host-suffix, youtube.co.ni, Global
+host-suffix, youtube.co.nl, Global
 host-suffix, youtube.co.nz, Global
+host-suffix, youtube.co.rs, Global
 host-suffix, youtube.co.th, Global
 host-suffix, youtube.co.tz, Global
 host-suffix, youtube.co.ug, Global
@@ -26339,6 +26347,7 @@ host-suffix, youtube.com.bo, Global
 host-suffix, youtube.com.br, Global
 host-suffix, youtube.com.by, Global
 host-suffix, youtube.com.co, Global
+host-suffix, youtube.com.cy, Global
 host-suffix, youtube.com.do, Global
 host-suffix, youtube.com.ec, Global
 host-suffix, youtube.com.ee, Global
@@ -26352,6 +26361,7 @@ host-suffix, youtube.com.hn, Global
 host-suffix, youtube.com.hr, Global
 host-suffix, youtube.com.jm, Global
 host-suffix, youtube.com.jo, Global
+host-suffix, youtube.com.kh, Global
 host-suffix, youtube.com.kw, Global
 host-suffix, youtube.com.lb, Global
 host-suffix, youtube.com.lv, Global
@@ -26384,6 +26394,7 @@ host-suffix, youtube.cr, Global
 host-suffix, youtube.cz, Global
 host-suffix, youtube.de, Global
 host-suffix, youtube.dk, Global
+host-suffix, youtube.ec, Global
 host-suffix, youtube.ee, Global
 host-suffix, youtube.es, Global
 host-suffix, youtube.fi, Global
@@ -26392,8 +26403,10 @@ host-suffix, youtube.ge, Global
 host-suffix, youtube.gr, Global
 host-suffix, youtube.gt, Global
 host-suffix, youtube.hk, Global
+host-suffix, youtube.hn, Global
 host-suffix, youtube.hr, Global
 host-suffix, youtube.hu, Global
+host-suffix, youtube.id, Global
 host-suffix, youtube.ie, Global
 host-suffix, youtube.in, Global
 host-suffix, youtube.iq, Global
@@ -26404,6 +26417,7 @@ host-suffix, youtube.jp, Global
 host-suffix, youtube.kr, Global
 host-suffix, youtube.kz, Global
 host-suffix, youtube.la, Global
+host-suffix, youtube.li, Global
 host-suffix, youtube.lk, Global
 host-suffix, youtube.lt, Global
 host-suffix, youtube.lu, Global
@@ -26445,6 +26459,7 @@ host-suffix, youtube.ua, Global
 host-suffix, youtube.ug, Global
 host-suffix, youtube.uy, Global
 host-suffix, youtube.vn, Global
+host-suffix, youtubebrandcast.com, Global
 host-suffix, youtubecisco.com, Global
 host-suffix, youtubeeducation.com, Global
 host-suffix, youtubefanfest.com, Global
@@ -26457,6 +26472,8 @@ host-suffix, youtubego.id, Global
 host-suffix, youtubego.in, Global
 host-suffix, youtubekids.com, Global
 host-suffix, youtubemobilesupport.com, Global
+host-suffix, youtubemusic.com, Global
+host-suffix, youtubetv.com, Global
 host-suffix, youversion.com, Global
 host-suffix, youversionapi.com, Global
 host-suffix, youwin.com, Global
@@ -26892,6 +26909,7 @@ host, ntppool2.time.nl, Global
 host, o1158394.ingest.us.sentry.io, Global
 host, o207216.ingest.sentry.io, Global
 host, o207216.ingest.us.sentry.io, Global
+host, o30969.ingest.us.sentry.io, Global
 host, o33249.ingest.sentry.io, Global
 host, o33249.ingest.us.sentry.io, Global
 host, o4504926511693824.ingest.sentry.io, Global

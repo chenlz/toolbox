@@ -1,9 +1,9 @@
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {isIP} from 'node:net';
-const sources = 'github category-ai-!cn microsoft google telegram geoip/telegram apple steam@cn steam geolocation-!cn'.split(' ');
-const names = 'GitHub category-ai-!cn Microsoft Google Telegram TelegramIP Apple SteamCN Steam Global'.split(' ');
-const min = [20,120,300,500,8,5,700,8,25,12000];
+const sources = 'github category-ai-!cn microsoft google telegram geoip/telegram apple steam@cn steam geolocation-!cn category-games@cn category-companies@cn category-entertainment@cn cn'.split(' ');
+const names = 'GitHub category-ai-!cn Microsoft Google Telegram TelegramIP Apple SteamCN Steam Global category-games@cn category-companies@cn category-entertainment@cn CN'.split(' ');
+const min = [20,120,300,500,8,5,700,8,25,12000,20,500,60,70000];
 const curl = url => execFileSync('curl',['-fsSL','--retry','3','--max-time','60',url],{encoding:'utf8',maxBuffer:16000000});
 const rev = execFileSync('git',['ls-remote','--exit-code','https://github.com/MetaCubeX/meta-rules-dat.git','refs/heads/meta'],{encoding:'utf8'}).slice(0,40);
 if(!/^[a-f0-9]{40}$/.test(rev)) throw Error('Invalid upstream revision');
@@ -27,7 +27,7 @@ const files = sources.map((source,i)=>{
    return kind+', '+value+', '+names[i];
  });
  const file='QuantumultX/'+names[i]+'.list';
- const old=fs.existsSync(file)?fs.readFileSync(file,'utf8').trim().split('\n').length:0;
+ const old=fs.existsSync(file)?fs.readFileSync(file,'utf8').trim().split('\n').filter(line=>line && !line.startsWith('#')).length:0;
  if(rows.length<Math.max(min[i],old*.75)) throw Error('Unexpected drop in '+file);
  console.log(file, rows.length);
  return [file,'# MetaCubeX/meta-rules-dat meta/geo/'+path+' | GPL-3.0 | use force-policy\n'+rows.join('\n')+'\n'];

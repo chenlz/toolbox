@@ -701,11 +701,16 @@ host-suffix, youtube.co.hu, Google
 host-suffix, youtube.co.id, Google
 host-suffix, youtube.co.il, Google
 host-suffix, youtube.co.in, Google
+host-suffix, youtube.co.it, Google
 host-suffix, youtube.co.jp, Google
 host-suffix, youtube.co.ke, Google
 host-suffix, youtube.co.kr, Google
 host-suffix, youtube.co.ma, Google
+host-suffix, youtube.co.me, Google
+host-suffix, youtube.co.ni, Google
+host-suffix, youtube.co.nl, Google
 host-suffix, youtube.co.nz, Google
+host-suffix, youtube.co.rs, Google
 host-suffix, youtube.co.th, Google
 host-suffix, youtube.co.tz, Google
 host-suffix, youtube.co.ug, Google
@@ -723,6 +728,7 @@ host-suffix, youtube.com.bo, Google
 host-suffix, youtube.com.br, Google
 host-suffix, youtube.com.by, Google
 host-suffix, youtube.com.co, Google
+host-suffix, youtube.com.cy, Google
 host-suffix, youtube.com.do, Google
 host-suffix, youtube.com.ec, Google
 host-suffix, youtube.com.ee, Google
@@ -736,6 +742,7 @@ host-suffix, youtube.com.hn, Google
 host-suffix, youtube.com.hr, Google
 host-suffix, youtube.com.jm, Google
 host-suffix, youtube.com.jo, Google
+host-suffix, youtube.com.kh, Google
 host-suffix, youtube.com.kw, Google
 host-suffix, youtube.com.lb, Google
 host-suffix, youtube.com.lv, Google
@@ -768,6 +775,7 @@ host-suffix, youtube.cr, Google
 host-suffix, youtube.cz, Google
 host-suffix, youtube.de, Google
 host-suffix, youtube.dk, Google
+host-suffix, youtube.ec, Google
 host-suffix, youtube.ee, Google
 host-suffix, youtube.es, Google
 host-suffix, youtube.fi, Google
@@ -776,8 +784,10 @@ host-suffix, youtube.ge, Google
 host-suffix, youtube.gr, Google
 host-suffix, youtube.gt, Google
 host-suffix, youtube.hk, Google
+host-suffix, youtube.hn, Google
 host-suffix, youtube.hr, Google
 host-suffix, youtube.hu, Google
+host-suffix, youtube.id, Google
 host-suffix, youtube.ie, Google
 host-suffix, youtube.in, Google
 host-suffix, youtube.iq, Google
@@ -788,6 +798,7 @@ host-suffix, youtube.jp, Google
 host-suffix, youtube.kr, Google
 host-suffix, youtube.kz, Google
 host-suffix, youtube.la, Google
+host-suffix, youtube.li, Google
 host-suffix, youtube.lk, Google
 host-suffix, youtube.lt, Google
 host-suffix, youtube.lu, Google
@@ -829,6 +840,7 @@ host-suffix, youtube.ua, Google
 host-suffix, youtube.ug, Google
 host-suffix, youtube.uy, Google
 host-suffix, youtube.vn, Google
+host-suffix, youtubebrandcast.com, Google
 host-suffix, youtubeeducation.com, Google
 host-suffix, youtubefanfest.com, Google
 host-suffix, youtubegaming.com, Google
@@ -840,6 +852,8 @@ host-suffix, youtubego.id, Google
 host-suffix, youtubego.in, Google
 host-suffix, youtubekids.com, Google
 host-suffix, youtubemobilesupport.com, Google
+host-suffix, youtubemusic.com, Google
+host-suffix, youtubetv.com, Google
 host-suffix, yt.be, Google
 host-suffix, ytimg.com, Google
 host-suffix, zukunftswerkstatt.de, Google
