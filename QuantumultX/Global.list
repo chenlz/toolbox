@@ -922,10 +922,13 @@ host-suffix, adpl.org.hk, Global
 host-suffix, adporn.cc, Global
 host-suffix, adpornu.xyz, Global
 host-suffix, ads-api.duolingo.com, Global
+host-suffix, ads-api.tiktok.com, Global
 host-suffix, ads-pixiv.net, Global
+host-suffix, ads-sg.tiktok.com, Global
 host-suffix, ads-twitter.com, Global
 host-suffix, ads-twitter.com, Global
 host-suffix, ads.sber.ru, Global
+host-suffix, ads.tiktok.com, Global
 host-suffix, ads.viqeo.tv, Global
 host-suffix, ads.yahoo.com, Global
 host-suffix, ads.yandex.ru, Global
@@ -1737,6 +1740,7 @@ host-suffix, analscreen.com, Global
 host-suffix, analtime.org, Global
 host-suffix, analvids.com, Global
 host-suffix, analytics-alv.google.com, Global
+host-suffix, analytics-sg.tiktok.com, Global
 host-suffix, analytics.cloud.unity3d.com, Global
 host-suffix, analytics.facebook.com, Global
 host-suffix, analytics.tiktok.com, Global
@@ -2248,6 +2252,7 @@ host-suffix, applexpo.net, Global
 host-suffix, applezh.com, Global
 host-suffix, applf.com, Global
 host-suffix, applfe.com, Global
+host-suffix, applicationinsights.azure.com, Global
 host-suffix, applicationinsights.io, Global
 host-suffix, applicationinsights.net, Global
 host-suffix, applle.com, Global
@@ -12408,7 +12413,6 @@ host-suffix, imtagram.com, Global
 host-suffix, imtintl.com, Global
 host-suffix, imzog.com, Global
 host-suffix, in-bank.ru, Global
-host-suffix, in.applicationinsights.azure.com, Global
 host-suffix, inaporn.com, Global
 host-suffix, inasian.club, Global
 host-suffix, inbox.ru, Global
@@ -12571,6 +12575,7 @@ host-suffix, instgram.com, Global
 host-suffix, institut-tibetain.org, Global
 host-suffix, instituteofwar.org, Global
 host-suffix, insuyo.xyz, Global
+host-suffix, int-azure-api.net, Global
 host-suffix, intagram.com, Global
 host-suffix, intagrm.com, Global
 host-suffix, intc.com, Global
@@ -16429,6 +16434,7 @@ host-suffix, namethatporn.com, Global
 host-suffix, namethatpornad.com, Global
 host-suffix, namu.wiki, Global
 host-suffix, nan-net.com, Global
+host-suffix, nano.org, Global
 host-suffix, nanopool.org, Global
 host-suffix, nantobank.co.jp, Global
 host-suffix, nanyang.com, Global
@@ -21626,6 +21632,7 @@ host-suffix, starlink.com, Global
 host-suffix, starott.com, Global
 host-suffix, starp2p.com, Global
 host-suffix, starplus.com, Global
+host-suffix, starrails.com, Global
 host-suffix, starship-ent.com, Global
 host-suffix, starsze.icu, Global
 host-suffix, start.com, Global
@@ -23526,6 +23533,7 @@ host-suffix, ustream.tv, Global
 host-suffix, usvimosquito.com, Global
 host-suffix, usvimosquitoproject.com, Global
 host-suffix, utdstc.com, Global
+host-suffix, utopia.cool, Global
 host-suffix, utopianpal.com, Global
 host-suffix, uug22.com, Global
 host-suffix, uug23.com, Global
@@ -24242,6 +24250,7 @@ host-suffix, vmwsalesrewards.com, Global
 host-suffix, vmwservices.com, Global
 host-suffix, vmwxw.com, Global
 host-suffix, vnanchoi.ca, Global
+host-suffix, vneshtbank.ru, Global
 host-suffix, vnet.link, Global
 host-suffix, vnware.net, Global
 host-suffix, voa.gov, Global
@@ -25006,6 +25015,7 @@ host-suffix, wilsoncenter.org, Global
 host-suffix, wimpmusic.com, Global
 host-suffix, windows, Global
 host-suffix, windows-int.net, Global
+host-suffix, windows-ppe.net, Global
 host-suffix, windows.com, Global
 host-suffix, windows.net, Global
 host-suffix, windows.nl, Global
@@ -26761,6 +26771,7 @@ host, adblogger.vk.ru, Global
 host, adeventtracker.spotify.com, Global
 host, adfstat.yandex.ru, Global
 host, adobeereg.com, Global
+host, ads-api.twitter.com, Global
 host, ads-gate.wildberries.ru, Global
 host, ads-img.mozilla.org, Global
 host, ads-integration.rustore.ru, Global
@@ -26850,7 +26861,6 @@ host, courses.myecnu.org, Global
 host, crl.versign.net, Global
 host, databank.worldbank.org, Global
 host, datarouter.apps.netherrealm.com, Global
-host, dc.applicationinsights.azure.com, Global
 host, dc.services.visualstudio.com, Global
 host, deribit.cdn.prismic.io, Global
 host, deutschewelle.h-cdn.com, Global
@@ -26879,7 +26889,6 @@ host, informer.yandex.ru, Global
 host, licdn.cn.cdn20.com, Global
 host, link.theplatform.com, Global
 host, live-patreon-marketing.pantheonsite.io, Global
-host, live.applicationinsights.azure.com, Global
 host, log.strm.yandex.ru, Global
 host, loyalnost-adv.ozon.ru, Global
 host, marketing-info.wildberries.ru, Global
@@ -26971,6 +26980,8 @@ host, stats.dev.telega.info, Global
 host, stats.rustore.ru, Global
 host, stats.telega.info, Global
 host, stats.vk-portal.net, Global
+host, stats.wordpress.com, Global
+host, stats.wp.com, Global
 host, stdtime.gov.hk, Global
 host, straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com, Global
 host, supercell.helpshift.com, Global

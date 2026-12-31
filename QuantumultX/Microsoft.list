@@ -15,6 +15,7 @@ host-suffix, api-extractor.com, Microsoft
 host-suffix, apihub-internal.cn, Microsoft
 host-suffix, apisof.net, Microsoft
 host-suffix, appcenter.ms, Microsoft
+host-suffix, applicationinsights.azure.com, Microsoft
 host-suffix, applicationinsights.io, Microsoft
 host-suffix, applicationinsights.net, Microsoft
 host-suffix, appserviceenvironment.cn, Microsoft
@@ -88,6 +89,7 @@ host-suffix, azurecosmosdb.info, Microsoft
 host-suffix, azurecosmosdb.net, Microsoft
 host-suffix, azurecr-test.cn, Microsoft
 host-suffix, azurecr.cn, Microsoft
+host-suffix, azurecr.io, Microsoft
 host-suffix, azuredatabricks.net, Microsoft
 host-suffix, azuredevopslaunch.com, Microsoft
 host-suffix, azuredigitaltwin.com, Microsoft
@@ -247,9 +249,9 @@ host-suffix, ie11.com, Microsoft
 host-suffix, ie8.co, Microsoft
 host-suffix, ie9.com, Microsoft
 host-suffix, imaginecup.pl, Microsoft
-host-suffix, in.applicationinsights.azure.com, Microsoft
 host-suffix, ingads.com, Microsoft
 host-suffix, insiderdevtour.com, Microsoft
+host-suffix, int-azure-api.net, Microsoft
 host-suffix, internetexplorer.co, Microsoft
 host-suffix, internetexplorer.com, Microsoft
 host-suffix, intunewiki.com, Microsoft
@@ -601,6 +603,7 @@ host-suffix, wbd.ms, Microsoft
 host-suffix, what-fan.net, Microsoft
 host-suffix, windows, Microsoft
 host-suffix, windows-int.net, Microsoft
+host-suffix, windows-ppe.net, Microsoft
 host-suffix, windows.com, Microsoft
 host-suffix, windows.net, Microsoft
 host-suffix, windows.nl, Microsoft
@@ -653,7 +656,6 @@ host, collaborateppe.download.prss.microsoft.com, Microsoft
 host, copilot-telemetry-service.githubusercontent.com, Microsoft
 host, copilot-telemetry.githubusercontent.com, Microsoft
 host, ctldl.windowsupdate.com, Microsoft
-host, dc.applicationinsights.azure.com, Microsoft
 host, dc.services.visualstudio.com, Microsoft
 host, developer.microsoft.com, Microsoft
 host, download.microsoft.com, Microsoft
@@ -674,7 +676,6 @@ host, itacademy.download.prss.microsoft.com, Microsoft
 host, itacademyuat.download.prss.microsoft.com, Microsoft
 host, lex.download.prss.microsoft.com, Microsoft
 host, lexuat.download.prss.microsoft.com, Microsoft
-host, live.applicationinsights.azure.com, Microsoft
 host, mbs.download.prss.microsoft.com, Microsoft
 host, mpnbenefits.download.prss.microsoft.com, Microsoft
 host, mpnbenefitsrtl.download.prss.microsoft.com, Microsoft

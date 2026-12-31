@@ -94,6 +94,7 @@ host-suffix, gemini.gstatic.com, category-ai-!cn
 host-suffix, gemma.ai, category-ai-!cn
 host-suffix, generativeai.google, category-ai-!cn
 host-suffix, githubcopilot.com, category-ai-!cn
+host-suffix, google.ai, category-ai-!cn
 host-suffix, grazie.ai, category-ai-!cn
 host-suffix, grazie.aws.intellij.net, category-ai-!cn
 host-suffix, grok.com, category-ai-!cn
